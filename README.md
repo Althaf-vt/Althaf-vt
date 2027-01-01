@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Althaf&fontSize=64&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Althaf, Full-Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Althaf&fontSize=64&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20AI%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Althaf, Full Stack AI Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&height=40&lines=NestJS%2C+React+and+TypeScript.;Backend+architecture+and+real-time+systems.;Applied+AI%3A+RAG%2C+vector+search+and+face+verification." alt="Backend architecture, real-time systems and applied AI" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&height=40&lines=LLM+Applications%2C+RAG+and+Vector+Search;Computer+Vision+and+eKYC;TypeScript%2C+NestJS+and+React;Domain-Driven+and+Event-Driven+Architecture" alt="LLM Applications, RAG and Vector Search, Computer Vision and eKYC, TypeScript, NestJS and React, Domain-Driven and Event-Driven Architecture" />
 
 </div>
 
@@ -10,7 +10,7 @@
 
 ## About Me
 
-I am a Full Stack Developer from Kerala, India, skilled in **TypeScript, Node.js, NestJS and React**. I build and deploy web applications, with hands-on experience in Clean Architecture, Domain-Driven Design, event-driven systems, CI/CD and application security, along with LLMs, vector databases and computer vision.
+I am a Full Stack AI Engineer from Kerala, India, building AI-powered web applications with **LLMs, RAG, vector search and computer vision**, on a foundation of **TypeScript, Node.js, NestJS and React**. I have hands-on experience in Clean Architecture, Domain-Driven Design, event-driven systems, CI/CD and application security.
 
 I am currently exploring **distributed systems and microservices architecture**.
 
